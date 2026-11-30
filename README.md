@@ -1,6 +1,6 @@
-# Advanced Excel Skills with Python and JSON
+# Advanced Copilot Skills in Excel: Python and JSON
 
-A focused 30-minute Stringfest Analytics webinar with George Mount. Use JSON settings to vary a report, then run and check a saved Python procedure inside a custom Excel skill.
+A focused 30-minute Stringfest Analytics webinar with George Mount. Use JSON settings to vary a report, then run and check a saved Python procedure inside a custom Copilot skill in Excel.
 
 **[Download the complete learner kit (ZIP)](https://github.com/stringfestdata/advanced-excel-skills-python-json-webinar/archive/refs/heads/main.zip)**
 
