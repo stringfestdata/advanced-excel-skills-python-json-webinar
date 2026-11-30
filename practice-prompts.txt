@@ -1,0 +1,19 @@
+JSON 1 - Detailed review
+@variance-review-json Use tblLocationPnL on Data with references/policy.json and references/review-layout.json. Create the formula-based calculations and the Review worksheet. Before editing, identify the source table and both JSON files you can actually read. If a required file is inaccessible, stop and name it. Keep Data unchanged. Check the headers, row count, sorting, formats and documented drivers against the selected files.
+
+JSON 2 - Manager view
+@variance-review-json Use the same Data table and the same references/policy.json, but apply references/manager-layout.json to a new Manager worksheet. Preserve Review. Show all material rows. Confirm whether both views contain the same eight rows and figures. Report any mismatch with the JSON layout.
+
+JSON - Layout repair
+@variance-review-json Compare Review and Manager with their selected JSON layout files. Correct any header, column order, number-format, font, fill or width mismatch. Preserve Data, the numeric formulas and every qualifying row. Report what you corrected and any setting you could not verify.
+
+PYTHON 1 - Initial check
+@expense-check-python Check tblExpenses on Data using the bundled Python script. Create ExpenseCheck and keep Data unchanged. Confirm the script you executed and the number of expenses flagged. If you cannot execute Python or read the script, stop and tell me.
+
+PYTHON 2 - Rerun after changing C7
+@expense-check-python Run the same script again on the current tblExpenses. Update ExpenseCheck. Keep Data unchanged and tell me what changed in the results.
+
+PYTHON - Missing input
+@expense-check-python Run the saved script against the current tblExpenses. If validation fails, report the exact error, do not replace missing amounts with zero, and identify any existing ExpenseCheck as an older snapshot. Keep Data unchanged.
+
+For PYTHON 2, first change Data!C7 from 1500 to 1501. Restore it to 1500 afterward. For the optional missing-input check, clear Data!B10, then restore 1000.
